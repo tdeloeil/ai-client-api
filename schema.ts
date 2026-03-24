@@ -80,6 +80,8 @@ export const ConversationResponseSchema = object({
   results: array(ResponseDataSchema),
 });
 
+export type DataContext = SchemaExtract<typeof DataContextSchema>;
+
 export type ConversationRequest = SchemaExtract<
   typeof ConversationRequestSchema
 >;
