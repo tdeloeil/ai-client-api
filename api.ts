@@ -1,7 +1,7 @@
 import ky from "ky";
-import { FromSchema, JSONSchema } from "deno-utils/json_schema.ts";
-import { request_json, safe_request } from "deno-utils/api.ts";
-import { read_b64_of_file } from "deno-utils/file.ts";
+import { FromSchema, JSONSchema } from "@flender/deno-utils/json_schema";
+import { request_json, safe_request } from "@flender/deno-utils/api";
+import { read_b64_of_file } from "@flender/deno-utils/file";
 import { ConversationRequest, ConversationResponseSchema } from "./schema.ts";
 
 export function create_client({ base_url }: { base_url: string }) {
@@ -19,7 +19,7 @@ export function create_client({ base_url }: { base_url: string }) {
               key_conversation,
               context,
             },
-          }),
+          }).json(),
           ConversationResponseSchema,
         ),
       stream: {},

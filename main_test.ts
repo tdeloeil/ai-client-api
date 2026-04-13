@@ -1,4 +1,4 @@
-import { create_client } from "./src/api.ts";
+import { create_client } from "./api.ts";
 
 if (import.meta.main) {
   console.log("Starting...");

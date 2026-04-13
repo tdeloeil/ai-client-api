@@ -14,7 +14,7 @@ import {
   string,
   union,
 } from "valibot";
-import { uuidSchema } from "deno-utils/validator.ts";
+import { uuidSchema } from "@flender/deno-utils/validator";
 
 type SchemaExtract<T extends GenericSchema> = InferOutput<T>;
 
